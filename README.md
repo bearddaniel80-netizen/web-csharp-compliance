@@ -195,7 +195,8 @@ curl -ikL localhost/api/data
 <h2 style="text-align:center;">IDE</h2>
 <table style="width: 100%">
 <tr>
-<td><a href="toolbox/eclipse/README.md">Eclipse</a></td>
+<td><a href="toolbox/code-server/README.md">Code Server</a></td>
+<td><a href="toolbox/rider/README.md">Jet Brains Rider</a></td>
 </tr>
 </table>
 </div>
@@ -274,9 +275,6 @@ A CSharp / React simple page that displays api data.
 
 ### BFF
 A CSharp BFF (backend for frontend) gateway protected by docker secrets file.
-
-### Playwrite
-Tests browser and api.
 
 ---
 
