@@ -1,4 +1,4 @@
-# web-csharp-compliance
+# web-react-csharp-compliance
 
 ## Description
 A secured api/frontend for the AQL platform.
